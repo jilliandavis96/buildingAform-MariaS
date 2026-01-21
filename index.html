@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+</head>
+<body>
+    
+    <h1>Website Feedback</h1>
+
+    <form>
+        <fieldset>
+            <legend>Your Information</legend>
+            
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Feedback</legend>
+            
+            <label for="type">Feedback Category:</label><br>
+            <select id="type" name="type" required>
+                <option value="">Choose one</option>
+                <option value="bug">Bug</option>
+                <option value="idea">Idea</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            
+            <label>How should we contact you?</label><br>
+            <input type="radio" id="byemail" name="contact" value="email">
+            <label for="byemail">Email</label><br>
+            <input type="radio" id="byphone" name="contact" value="phone">
+            <label for="byphone">Phone</label><br><br>
+            
+            <label>What interests you?</label><br>
+            <input type="checkbox" id="news" name="interest" value="news">
+            <label for="news">Newsletter</label><br>
+            <input type="checkbox" id="promos" name="interest" value="promos">
+            <label for="promos">Promotions</label><br>
+            <input type="checkbox" id="tips" name="interest" value="tips">
+            <label for="tips">Tips</label><br><br>
+            
+            <label for="message">Comments:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40"></textarea><br><br>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
